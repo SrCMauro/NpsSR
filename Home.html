@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/Home.css">
+  <title>Satisfação - SR Consulting</title>
+</head>
+<body>
+  <div class="thanksContainer">
+    <!---<p class="logo">LOGO</p> -->
+    <h1>SR Consulting</h1>
+    <img src="/LOGO-SR.png" class="logo">
+    <p>Obrigado por dedicar seu tempo!</p>
+    <p>
+      Queremos conhecer sua opinião e garantir que continuemos entregando valor e excelência.
+      <p class="bold">Por favor, responda o questionário abaixo:</p>
+    </p>
+  </div>
+
+  <form>
+    <!-- Pergunta 1 -->
+    <p class="Pergunta">Em uma escala de 0 a 10, qual a probabilidade de você recomendar a SR Consulting a outra empresa que também utiliza Salesforce?</p>
+    <div class="radios">
+      <!-- Agrupamento correto com name="recomendacao" -->
+      <input type="radio" id="nota1" name="recomendacao" value="1"><label for="nota1">1</label>
+      <input type="radio" id="nota2" name="recomendacao" value="2"><label for="nota2">2</label>
+      <input type="radio" id="nota3" name="recomendacao" value="3"><label for="nota3">3</label>
+      <input type="radio" id="nota4" name="recomendacao" value="4"><label for="nota4">4</label>
+      <input type="radio" id="nota5" name="recomendacao" value="5"><label for="nota5">5</label>
+      <input type="radio" id="nota6" name="recomendacao" value="6"><label for="nota6">6</label>
+      <input type="radio" id="nota7" name="recomendacao" value="7"><label for="nota7">7</label>
+      <input type="radio" id="nota8" name="recomendacao" value="8"><label for="nota8">8</label>
+      <input type="radio" id="nota9" name="recomendacao" value="9"><label for="nota9">9</label>
+      <input type="radio" id="nota10" name="recomendacao" value="10"><label for="nota10">10</label>
+    </div>
+
+    <!-- Texto livre -->
+    <p>Qual o principal motivo da sua nota?</p>
+    <textarea class="textBox" name="motivo_nota" rows="4" cols="50"></textarea>
+
+    <!-- Pergunta 2 -->
+    <p>A SR Consulting conseguiu entender as necessidades estratégicas do seu negócio e conectar isso ao uso do Salesforce?</p>
+    <input type="radio" id="entendimento1" name="entendimento" value="5"><label for="entendimento1">Sim, totalmente</label><br>
+    <input type="radio" id="entendimento2" name="entendimento" value="4"><label for="entendimento2">Parcialmente</label><br>
+    <input type="radio" id="entendimento3" name="entendimento" value="3"><label for="entendimento3">Não</label><br>
+    <input type="radio" id="entendimento4" name="entendimento" value="2"><label for="entendimento4">Não sei</label><br>
+
+    <!-- Pergunta 3 -->
+    <p>Você acredita que os serviços entregues geraram retorno tangível?</p>
+    <input type="radio" id="retorno1" name="retorno" value="5"><label for="retorno1">Sim, claramente</label><br>
+    <input type="radio" id="retorno2" name="retorno" value="4"><label for="retorno2">Em parte</label><br>
+    <input type="radio" id="retorno3" name="retorno" value="3"><label for="retorno3">Ainda não percebo</label><br>
+    <input type="radio" id="retorno4" name="retorno" value="2"><label for="retorno4">Não sei mensurar</label><br>
+
+    <!-- Pergunta 4 -->
+    <p>Os usuários da sua empresa adotaram a solução entregue com facilidade?</p>
+    <input type="radio" id="adocao1" name="adocao" value="5"><label for="adocao1">Sim, todos</label><br>
+    <input type="radio" id="adocao2" name="adocao" value="4"><label for="adocao2">Em parte</label><br>
+    <input type="radio" id="adocao3" name="adocao" value="3"><label for="adocao3">Poucos usuários</label><br>
+    <input type="radio" id="adocao4" name="adocao" value="2"><label for="adocao4">Ainda temos resistência</label><br>
+
+    <!-- Pergunta 5 -->
+    <p>A consultoria entregou padrões, processos ou ferramentas que melhoraram a governança do Salesforce?</p>
+    <input type="radio" id="governanca1" name="governanca" value="1"><label for="governanca1">Sim</label><br>
+    <input type="radio" id="governanca2" name="governanca" value="2"><label for="governanca2">Parcialmente</label><br>
+    <input type="radio" id="governanca3" name="governanca" value="3"><label for="governanca3">Não foi abordado</label><br>
+    <input type="radio" id="governanca4" name="governanca" value="4"><label for="governanca4">Não sei</label><br>
+
+    <!-- Pergunta 6 -->
+    <p>O suporte e os treinamentos oferecidos atenderam suas expectativas?</p>
+    <input type="radio" id="suporte1" name="suporte" value="1"><label for="suporte1">Sim</label><br>
+    <input type="radio" id="suporte2" name="suporte" value="2"><label for="suporte2">Parcialmente</label><br>
+    <input type="radio" id="suporte3" name="suporte" value="3"><label for="suporte3">Não foi abordado</label><br>
+    <input type="radio" id="suporte4" name="suporte" value="4"><label for="suporte4">Não sei</label><br>
+
+    <!-- Pergunta 7 -->
+    <p>Como você avaliaria a comunicação e a parceria da SR Consulting durante o projeto?</p>
+    <input type="radio" id="comunicacao1" name="comunicacao" value="1"><label for="comunicacao1">Excelente</label><br>
+    <input type="radio" id="comunicacao2" name="comunicacao" value="2"><label for="comunicacao2">Boa</label><br>
+    <input type="radio" id="comunicacao3" name="comunicacao" value="3"><label for="comunicacao3">Regular</label><br>
+    <input type="radio" id="comunicacao4" name="comunicacao" value="4"><label for="comunicacao4">Insuficiente</label><br>
+
+    <!-- Pergunta 8 -->
+    <p>A SR Consulting entregou o que foi prometido inicialmente?</p>
+    <input type="radio" id="entregas1" name="entregas" value="1"><label for="entregas1">Sim, tudo</label><br>
+    <input type="radio" id="entregas2" name="entregas" value="2"><label for="entregas2">A maioria das entregas</label><br>
+    <input type="radio" id="entregas3" name="entregas" value="3"><label for="entregas3">Entregas parciais</label><br>
+    <input type="radio" id="entregas4" name="entregas" value="4"><label for="entregas4">Não entregou como esperado</label><br>
+
+    <!-- Pergunta 9 -->
+    <p>Você sente que a SR Consulting é uma parceira que pode acompanhar a evolução da sua empresa?</p>
+    <input type="radio" id="parceria1" name="parceria" value="1"><label for="parceria1">Sim, com certeza</label><br>
+    <input type="radio" id="parceria2" name="parceria" value="2"><label for="parceria2">Talvez</label><br>
+    <input type="radio" id="parceria3" name="parceria" value="3"><label for="parceria3">Não vejo essa possibilidade</label><br>
+
+    <!-- Pergunta 10 -->
+    <p>Como você se sentiria se não pudesse mais contar com a SR Consulting amanhã?</p>
+    <input type="radio" id="sentimento1" name="sentimento" value="1"><label for="sentimento1">Muito desapontado</label><br>
+    <input type="radio" id="sentimento2" name="sentimento" value="2"><label for="sentimento2">Um pouco desapontado</label><br>
+    <input type="radio" id="sentimento3" name="sentimento" value="3"><label for="sentimento3">Não ficaria desapontado</label><br>
+
+    <!-- Texto adicional -->
+    <p>Há algo que você acredita que poderia ser melhorado nos serviços da SR Consulting?</p>
+    <textarea class="textBox" name="melhorias" rows="4" cols="50"></textarea>
+
+    <p>O que mais te surpreendeu positivamente no trabalho da SR?</p>
+    <textarea class="textBox" name="pontos_positivos" rows="4" cols="50"></textarea>
+
+    <p>Existem serviços adicionais que você gostaria de ver incorporados ao nosso portfólio?</p>
+    <textarea class="textBox" name="servicos_desejados" rows="4" cols="50"></textarea>
+
+    <p>Você estaria disposto a compartilhar um depoimento com outros clientes sobre sua experiência com a SR Consulting?</p>
+    <textarea class="textBox" name="depoimento" rows="4" cols="50"></textarea>
+
+    <!-- Botão -->
+    <button type="submit">Enviar</button>
+  </form>
+
+  <footer>
+    <p>2025 SR Consulting</p>
+  </footer>
+</body>
+</html>
